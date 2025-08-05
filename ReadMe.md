@@ -2,6 +2,10 @@
 
 An immersive, visually engaging **Space-Themed Web Page** created using **HTML**, **CSS**, and **JavaScript**. The project showcases advanced animation, scroll-triggered transitions, and responsive design to simulate a dynamic cosmic experience.
 
+Deployed on vercel!! Check it Out:
+
+https://space-interactivity.vercel.app/
+
 ---
 
 ## 📸 Screenshot
